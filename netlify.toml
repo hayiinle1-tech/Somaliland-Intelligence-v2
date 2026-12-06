@@ -1,0 +1,10 @@
+# Netlify: static site, no build step. Netlify redeploys automatically each
+# time the GitHub Action commits new data to the repository.
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300"

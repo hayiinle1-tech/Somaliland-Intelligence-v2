@@ -1,0 +1,65 @@
+{
+  "_help": "Add or remove sources here. 'google_news' and 'bing_news' entries are search queries. 'rss' entries are direct feed URLs. Sources that fail are skipped and reported in data/status.json.",
+  "google_news": [
+    "Somaliland",
+    "Somaliland recognition",
+    "Somaliland diplomacy",
+    "Somaliland Ethiopia",
+    "Somaliland Somalia",
+    "Somaliland United States",
+    "Somaliland Taiwan",
+    "Somaliland UAE",
+    "Somaliland Israel",
+    "Somaliland China",
+    "Somaliland Turkey",
+    "Somaliland Egypt",
+    "Somaliland Djibouti",
+    "Somaliland Kenya",
+    "Somaliland United Kingdom",
+    "Berbera port",
+    "Berbera corridor",
+    "Berbera military base",
+    "Somaliland Red Sea",
+    "Somaliland Bab el-Mandeb",
+    "Somaliland economy",
+    "Somaliland investment",
+    "Somaliland trade",
+    "Somaliland livestock export",
+    "Somaliland shilling",
+    "Somaliland mining OR oil OR gas",
+    "Somaliland DP World",
+    "Hargeisa"
+  ],
+  "google_news_other_languages": [
+    {"q": "أرض الصومال", "hl": "ar", "gl": "AE", "ceid": "AE:ar"},
+    {"q": "Somaliland", "hl": "fr", "gl": "FR", "ceid": "FR:fr"},
+    {"q": "Somaliland", "hl": "tr", "gl": "TR", "ceid": "TR:tr"}
+  ],
+  "bing_news": [
+    "Somaliland",
+    "Somaliland recognition",
+    "Somaliland economy",
+    "Berbera"
+  ],
+  "gdelt": [
+    "Somaliland",
+    "Berbera"
+  ],
+  "rss": [
+    {"name": "Somaliland Chronicle", "url": "https://www.somalilandchronicle.com/feed/"},
+    {"name": "Horn Diplomat", "url": "https://www.horndiplomat.com/feed/"},
+    {"name": "Somaliland Standard", "url": "https://www.somalilandstandard.com/feed/"},
+    {"name": "Somaliland Sun", "url": "https://www.somalilandsun.com/feed/"},
+    {"name": "Somaliland Post", "url": "https://somalilandpost.news/feed/"},
+    {"name": "Saxafi Media", "url": "https://saxafimedia.com/feed/"},
+    {"name": "Berbera News", "url": "https://www.berberanews.net/feed/"},
+    {"name": "Hiiraan Online", "url": "https://www.hiiraan.com/rss/news.xml"},
+    {"name": "Horn Observer", "url": "https://hornobserver.com/feed/"},
+    {"name": "Garowe Online", "url": "https://www.garoweonline.com/en/rss"},
+    {"name": "Addis Standard", "url": "https://addisstandard.com/feed/"},
+    {"name": "The East African", "url": "https://www.theeastafrican.co.ke/rss"},
+    {"name": "AllAfrica Somaliland", "url": "https://allafrica.com/tools/headlines/rdf/somalia/headlines.rdf"},
+    {"name": "Crisis Group", "url": "https://www.crisisgroup.org/rss"},
+    {"name": "The Africa Report", "url": "https://www.theafricareport.com/feed/"}
+  ]
+}
