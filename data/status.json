@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-23T06:03:44+00:00",
- "sources_ok": 44,
+ "generated": "2026-12-23T13:52:10+00:00",
+ "sources_ok": 45,
  "sources_total": 52,
- "new_stories": 6,
- "merged_reports": 0,
- "total_stories": 531,
+ "new_stories": 14,
+ "merged_reports": 4,
+ "total_stories": 541,
  "sources": [
   {
    "source": "Google News: Somaliland",
    "ok": true,
-   "relevant_items": 88,
+   "relevant_items": 90,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "source": "Google News: Somaliland recognition",
    "ok": true,
-   "relevant_items": 49,
+   "relevant_items": 52,
    "error": null,
    "seconds": 0.4
   },
   {
    "source": "Google News: Somaliland diplomacy",
    "ok": true,
-   "relevant_items": 32,
+   "relevant_items": 29,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   {
    "source": "Google News: Somaliland Ethiopia",
    "ok": true,
-   "relevant_items": 18,
+   "relevant_items": 16,
    "error": null,
    "seconds": 0.5
   },
@@ -44,14 +44,14 @@
   {
    "source": "Google News: Somaliland United States",
    "ok": true,
-   "relevant_items": 22,
+   "relevant_items": 21,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.7
   },
   {
    "source": "Google News: Somaliland Taiwan",
    "ok": true,
-   "relevant_items": 21,
+   "relevant_items": 22,
    "error": null,
    "seconds": 0.3
   },
@@ -81,12 +81,12 @@
    "ok": true,
    "relevant_items": 16,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "source": "Google News: Somaliland Egypt",
    "ok": true,
-   "relevant_items": 19,
+   "relevant_items": 20,
    "error": null,
    "seconds": 0.4
   },
@@ -100,21 +100,21 @@
   {
    "source": "Google News: Somaliland Kenya",
    "ok": true,
-   "relevant_items": 21,
+   "relevant_items": 20,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "source": "Google News: Somaliland United Kingdom",
    "ok": true,
    "relevant_items": 10,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source": "Google News: Berbera port",
    "ok": true,
-   "relevant_items": 14,
+   "relevant_items": 13,
    "error": null,
    "seconds": 0.3
   },
@@ -135,35 +135,35 @@
   {
    "source": "Google News: Somaliland Red Sea",
    "ok": true,
-   "relevant_items": 39,
+   "relevant_items": 37,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source": "Google News: Somaliland Bab el-Mandeb",
    "ok": true,
-   "relevant_items": 5,
-   "error": null,
-   "seconds": 0.2
-  },
-  {
-   "source": "Google News: Somaliland economy",
-   "ok": true,
-   "relevant_items": 34,
+   "relevant_items": 7,
    "error": null,
    "seconds": 0.3
   },
   {
+   "source": "Google News: Somaliland economy",
+   "ok": true,
+   "relevant_items": 37,
+   "error": null,
+   "seconds": 0.4
+  },
+  {
    "source": "Google News: Somaliland investment",
    "ok": true,
-   "relevant_items": 42,
+   "relevant_items": 45,
    "error": null,
    "seconds": 0.4
   },
   {
    "source": "Google News: Somaliland trade",
    "ok": true,
-   "relevant_items": 34,
+   "relevant_items": 33,
    "error": null,
    "seconds": 0.4
   },
@@ -184,16 +184,16 @@
   {
    "source": "Google News: Somaliland mining OR oil OR gas",
    "ok": true,
-   "relevant_items": 17,
+   "relevant_items": 15,
    "error": null,
    "seconds": 0.4
   },
   {
    "source": "Google News: Somaliland DP World",
    "ok": true,
-   "relevant_items": 9,
+   "relevant_items": 8,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "source": "Google News: Hargeisa",
@@ -205,14 +205,14 @@
   {
    "source": "Google News [ar]: أرض الصومال",
    "ok": true,
-   "relevant_items": 27,
+   "relevant_items": 30,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "source": "Google News [fr]: Somaliland",
    "ok": true,
-   "relevant_items": 5,
+   "relevant_items": 6,
    "error": null,
    "seconds": 0.3
   },
@@ -228,56 +228,56 @@
    "ok": true,
    "relevant_items": 14,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "source": "Bing News: Somaliland recognition",
    "ok": true,
    "relevant_items": 14,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "source": "Bing News: Somaliland economy",
    "ok": true,
-   "relevant_items": 8,
+   "relevant_items": 5,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source": "Bing News: Berbera",
    "ok": true,
    "relevant_items": 13,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source": "RSS: Somaliland Chronicle",
    "ok": true,
    "relevant_items": 8,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "source": "RSS: Horn Diplomat",
    "ok": true,
-   "relevant_items": 8,
+   "relevant_items": 7,
    "error": null,
    "seconds": 0.4
   },
   {
    "source": "RSS: Somaliland Standard",
    "ok": true,
-   "relevant_items": 0,
+   "relevant_items": 3,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.6
   },
   {
    "source": "RSS: Somaliland Sun",
    "ok": true,
    "relevant_items": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.4
   },
   {
    "source": "RSS: Somaliland Post",
@@ -291,84 +291,84 @@
    "ok": false,
    "relevant_items": 0,
    "error": "SSLError",
-   "seconds": 9.6
+   "seconds": 9.5
   },
   {
    "source": "RSS: Berbera News",
    "ok": true,
    "relevant_items": 0,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.9
   },
   {
    "source": "RSS: Hiiraan Online",
    "ok": false,
    "relevant_items": 0,
    "error": "HTTP 404",
-   "seconds": 9.2
+   "seconds": 9.4
   },
   {
    "source": "RSS: Horn Observer",
    "ok": false,
    "relevant_items": 0,
    "error": "HTTP 404",
-   "seconds": 9.2
+   "seconds": 9.4
   },
   {
    "source": "RSS: Garowe Online",
    "ok": true,
    "relevant_items": 0,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "source": "RSS: Addis Standard",
    "ok": false,
    "relevant_items": 0,
    "error": "HTTP 403",
-   "seconds": 9.2
+   "seconds": 9.3
   },
   {
    "source": "RSS: The East African",
    "ok": false,
    "relevant_items": 0,
    "error": "HTTP 403",
-   "seconds": 10.2
+   "seconds": 9.8
   },
   {
    "source": "RSS: AllAfrica Somaliland",
    "ok": true,
-   "relevant_items": 6,
+   "relevant_items": 5,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "RSS: Crisis Group",
    "ok": true,
    "relevant_items": 0,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   {
    "source": "RSS: The Africa Report",
    "ok": true,
    "relevant_items": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "GDELT: Somaliland",
-   "ok": false,
-   "relevant_items": 0,
-   "error": "HTTP 429",
-   "seconds": 52.1
+   "ok": true,
+   "relevant_items": 2,
+   "error": null,
+   "seconds": 17.8
   },
   {
    "source": "GDELT: Berbera",
    "ok": false,
    "relevant_items": 0,
    "error": "HTTP 429",
-   "seconds": 49.5
+   "seconds": 44.4
   }
  ]
 }
